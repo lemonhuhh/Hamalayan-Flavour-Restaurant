@@ -1,0 +1,38 @@
+
+ .slider01{
+    background-image: url('/slider01.jpg');
+ }
+
+/* .products{
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+} */
+
+
+.card{
+    width: 200px;
+    height: auto;
+    padding:15px;
+    background: white;
+    border-radius: 10px;
+    background-image: url('/assets/Rectangle\ 69.png');
+    color: aliceblue;
+}
+.card img{
+    width: 200px;
+    height: auto;
+}
+
+.products{
+  display: grid;
+  grid-template-columns: repeat(4,1fr);
+  gap: 20px;
+}
+.banner{
+    display: flex;
+}
+.banner ul{
+    display: flex;
+    gap:45px
+}
